@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/Projects/TEMPLATE/1/My-Galgame" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Projects/TEMPLATE/1/pvz" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Projects/TEMPLATE/FREERTOS/RTOS" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Projects/TEMPLATE/FREERTOS/copy/freertos_test" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Projects/TEMPLATE/GPIO_LED_TEMPLATE" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Projects/TEMPLATE/PID/1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Projects/TEMPLATE/SPI/spitest" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Projects/TEMPLATE/TIMER_LED/TIMER" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Projects/TEMPLATE/test/freertos_test" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Projects/TEMPLATE/uart_dma/1012" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Projects/sj" vcs="Git" />
+  </component>
+</project>
